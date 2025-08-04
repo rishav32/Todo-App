@@ -1,0 +1,33 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Log files
+*.log
+logs/
+npm-debug.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Runtime files
+*.pid
+*.seed
+
+# Optional cache and build output
+.cache/
+dist/
+build/
+
+# Coverage reports
+coverage/
+
+# dotenv backups
+.env.*.local
